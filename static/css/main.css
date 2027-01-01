@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.content {
+    margin: 40px auto;
+    width: 400px;
+    max-width: 95%;
+}
+
+h1, h4 {
+    text-align: center;
+}
+
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid #aaa;
+}
+
+th {
+    height: 30px;
+}
+
+td {
+    text-align: center;
+    padding: 8px;
+}
+
+.form {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#content {
+    width: 70%;
+}
+
+.delete-link {
+    background: none;
+    border: none;
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+    font: inherit;
+}
